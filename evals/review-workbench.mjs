@@ -12,7 +12,7 @@ const Criterion = z.object({ idea_id: Id, axis: z.enum(["recognition", "applicat
 const ReviewInput = z.object({ response_id: Id, reviewer: Reviewer, role: z.enum(["initial", "adjudicator"]),
   criteria: z.array(Criterion).min(1).max(12), failure_types: z.array(z.enum(FAILURE_TYPES)).max(8), rationale: Text }).strict();
 const SectionInput = z.object({ section_id: Id, reviewer: Reviewer, outcome: z.enum(["agreed", "needs-correction"]),
-  idea_ids: z.array(Id).max(203), notes: z.string().max(24000), source_checked: z.literal(true) }).strict();
+  idea_ids: z.array(Id).max(208), notes: z.string().max(24000), source_checked: z.literal(true) }).strict();
 const Packet = z.object({ schema_version: z.literal(1), assignment_sha256: Hash, rubric: Text,
   cases: z.array(z.object({ case_id: Id, prompt: Prose,
     responses: z.array(z.object({ id: Id, output_sha256: Hash, text: Prose }).strict()).min(3).max(4) }).strict()).min(1).max(2000) }).strict();

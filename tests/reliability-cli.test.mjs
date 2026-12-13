@@ -17,7 +17,7 @@ describe("offline reliability service command interface", () => {
   });
   it("reports honest gaps without provider calls", async () => {
     const { stdout } = await run(["report"]), report = JSON.parse(stdout);
-    expect(report.provider_calls).toBe(0); expect(report.missing_obligations).toHaveLength(812);
+    expect(report.provider_calls).toBe(0); expect(report.missing_obligations).toHaveLength(832);
     expect(report.metrics.distinct_held_out_cases_judged).toBe(0);
   });
   it("returns unsuccessful while required evidence is missing", async () => {

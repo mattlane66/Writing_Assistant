@@ -7,7 +7,7 @@ const suite = JSON.parse(await readFile(new URL("../evals/book-review-bookey-com
 describe("Bookey supplied-page completion, not primary-book or idea mastery", () => {
   it("accounts for every supplied page while preserving source-content limits", async () => {
     const coverage = await getWritingCoverage({});
-    expect(coverage).toMatchObject({ card_count: 203, tracked_model_reviewed_pages: 1310, visually_dispositioned_pages: 50, undispositioned_pages: 0, unreviewed_pages: 50 });
+    expect(coverage).toMatchObject({ card_count: 208, tracked_model_reviewed_pages: 1310, visually_dispositioned_pages: 50, undispositioned_pages: 0, unreviewed_pages: 50 });
     expect(coverage.sources.every(s => s.first_pass_disposition_complete)).toBe(true);
     const bookey = coverage.sources.find(s => s.id === "bookey-100-ways-summary");
     expect(bookey).toMatchObject({ tracked_model_reviewed_pages: 106, visually_dispositioned_pages: 17, undispositioned_pages: 0, first_pass_disposition_complete: true });

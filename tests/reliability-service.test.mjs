@@ -39,8 +39,8 @@ function fixture({ origin = "independent-held-out", id = "private-case-one" } = 
 const report = e => assessReliabilityEvidence(e, plan);
 
 describe("idea-by-idea reliability plan", () => {
-  it("creates 812 obligations across 203 provisional ideas and 171 section audits", () => {
-    expect(full.totals).toEqual({ ideas: 203, methods: 40, sections: 171, idea_axis_obligations: 812 });
+  it("creates 832 obligations across 208 provisional ideas and 171 section audits", () => {
+    expect(full.totals).toEqual({ ideas: 208, methods: 45, sections: 171, idea_axis_obligations: 832 });
     expect(full.ideas.every(i => i.obligations.length === 4)).toBe(true);
     expect(full.method_ids.every(id => full.ideas.some(i => i.method_ids.includes(id)))).toBe(true);
     expect(full.source_limitations).toHaveLength(2);
@@ -48,7 +48,7 @@ describe("idea-by-idea reliability plan", () => {
   });
   it("cannot infer observations from an empty ledger or source-page completion", () => {
     const r = assessReliabilityEvidence(emptyReliabilityEvidence(full), full);
-    expect(r.missing_obligations).toHaveLength(812); expect(r.missing_sections).toHaveLength(171);
+    expect(r.missing_obligations).toHaveLength(832); expect(r.missing_sections).toHaveLength(171);
     expect(r.metrics).toMatchObject({ distinct_held_out_cases_judged: 0, pass_rate: null, pass_rate_interval: null });
     expect(r.gates.every(g => g.status === "unverified")).toBe(true);
     expect(r).toMatchObject({ public_launch_verified: false, semantic_guarantee: false, provider_calls: 0 });

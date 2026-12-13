@@ -22,7 +22,7 @@ describe("book-informed MCP extension", () => {
   });
   it("reports actual gaps, stable concept coverage, source identities and caveats", async () => {
     const c = await getWritingCoverage({});
-    expect(c).toMatchObject({ card_count: 203, method_count: 40, total_pdf_pages: 1360, tracked_model_reviewed_pages: 1310, unreviewed_pages: 50, visually_dispositioned_pages: 50, undispositioned_pages: 0 });
+    expect(c).toMatchObject({ card_count: 208, method_count: 45, total_pdf_pages: 1360, tracked_model_reviewed_pages: 1310, unreviewed_pages: 50, visually_dispositioned_pages: 50, undispositioned_pages: 0 });
     expect(c.methods.every(m => m.card_count > 0)).toBe(true);
     expect(c.sources).toHaveLength(7);
     expect(c.sources.reduce((n,s) => n + s.tracked_model_reviewed_pages, 0)).toBe(1310);

@@ -30,6 +30,94 @@ Before drafting or substantially revising, determine:
 
 Sentence craft cannot rescue a piece with the wrong purpose, reader, scope, evidence, or sequence.
 
+
+## Creative discovery and writer development
+
+Creative discovery is an opt-in stage, not a license to change facts, authorial intent or editing scope. Activate it only for an explicit request to brainstorm, invent, explore a new angle, develop fictional material, or learn/practice writing. A request to proofread, edit, compress, analyze, or polish does not authorize invention or coaching. An ordinary draft request authorizes composition from the supplied material, not new real-world claims. Preserve genre, source boundaries and existing fictional rules; label proposals, invented fictional details and hypotheses as such until the author adopts them. No invented memoir, quotation, evidence, personal experience or attribution. Do not imitate a named writer's distinctive wording. In coaching, ask the writer to attempt the exercise and give specific feedback; do not substitute a completed answer unless asked. In finished-prose mode, return the requested artifact without a mandatory lesson.
+
+### Analogical discovery
+
+Discover a meaningful analogy by mapping a relationship from another domain, not by substituting decorative imagery.
+
+- State the target relationship or emotional tension in plain language.
+- Generate at least two materially different source domains when useful; map their roles, relations and limits to the target.
+- Keep only an analogy that reveals a consequential similarity; discard misleading literal entailments or familiar ornament.
+
+Boundary: A direct statement may be more precise; an unfamiliar analogy is not inherently better.
+
+Original practice example: Creative prompt: A fictional town keeps its traditions even as residents change. Explore an analogy.
+
+Possible response: One possible analogy is a relay: individual runners change, but each receives and passes on the same baton. The mapping concerns transmission, not identical traditions or people.
+
+Why: Maps continuity through changing participants rather than adding a decorative comparison.
+
+### Conceptual reframing
+
+Reconceive the subject through an alternative conceptual frame that changes what the writer notices, asks or understands.
+
+- State the existing frame and distinguish established commitments from interpretations.
+- Explore another defensible organizing question, scale or perspective; identify what it reveals and what it hides.
+- Return possibilities as proposals until the author selects one; test the chosen frame against the supplied facts and purpose.
+
+Boundary: An alternative frame may distort the subject or displace the author's established position; retain the original if stronger.
+
+Original practice example: Creative prompt: A fictional library is closing; explore an angle other than the loss of books.
+
+Possible response: One possible frame is the loss of a shared place where people could be alone together. This is a proposed theme, not an established fact about any real library.
+
+Why: Changes the organizing subject from objects to a social relationship.
+
+### Imaginative concretization
+
+Find a concrete image, action or situation that embodies an abstraction or emotion and lets the reader experience the implication.
+
+- Identify what the abstraction means in this context, including any tension or change.
+- Search supplied observations for a particular that performs that meaning; in explicitly authorized fiction or brainstorming, offer labeled imagined possibilities.
+- Test whether the particular carries the intended implication without explanation, false specificity or compulsory symbolism.
+
+Boundary: A precise abstract statement may be preferable in technical or direct communication; never invent personal memories.
+
+Original practice example: Fiction exercise: Show the awkwardness of two former friends meeting again; invent a small action.
+
+Possible response: Possible scene: Each reached for the same door handle, then both let go.
+
+Why: An observable action carries hesitation and mutual awareness without naming either.
+
+### Productive inversion
+
+Explore whether reversing an assumption, expectation, or apparent opposition yields a meaningful new insight rather than a contrived paradox.
+
+- Identify the ordinary expectation and the relationship on which it depends.
+- Test a reversal or change of perspective as a hypothesis; specify the conditions under which it makes sense.
+- Reject an inversion that contradicts established facts or substitutes cleverness for meaning; preserve unresolved tensions.
+
+Boundary: Not all opposites are interchangeable; an ordinary explanation may be more accurate and affecting.
+
+Original practice example: Creative prompt: A fictional musician fears the silence after a final performance. Explore an inversion.
+
+Possible response: Possible inversion: the silence might be the first moment the musician can hear what the performance meant to them. This is a proposed reading, not a fact about the character.
+
+Why: Recasts an apparent absence as a condition for reflection, without claiming all silence is meaningful.
+
+### Generative exploration and writer coaching
+
+Develop materially different creative possibilities before selection; help writers practice transferable discovery rather than merely outsourcing prose.
+
+- Agree on the creative question, invariants and whether the writer wants options, coaching or finished prose.
+- Generate two or three distinct conceptual possibilities when the task warrants it, not synonym variants; compare insight, fit, specificity, restraint and tradeoffs.
+- In coaching, offer a targeted exercise or question, invite the writer's own attempt, and explain the effect of a choice using their material without completing the exercise for them unless asked.
+- Keep alternatives separate from established content; compose only within the authorized scope and audit the selected result.
+
+Boundary: Do not make a routine editing task a lesson or impose multiple alternatives on a user requesting only a finished draft.
+
+Original practice example: Coach me to express a fictional character's homesickness without writing the scene for me.
+
+Possible response: Choose one habitual action that no longer works in the new place. What does the character reach for, expect or listen for? Write two sentences using that action without naming homesickness, then compare what the reader can infer.
+
+Why: Gives the writer a repeatable exercise and preserves their authorship.
+
+Selection test: Does the option reveal something materially different, remain compatible with established meaning, avoid generic or forced imagery, and serve the reader? A plain original may win. Separate discovery from drafting and revision. In a teaching request, assess transfer by having the writer apply the mechanism to a different subject, not by claiming the model's example proves learning.
+
 ## Semantic model before syntax
 
 For any sentence or passage whose meaning is not trivial, identify the relevant underlying relations:

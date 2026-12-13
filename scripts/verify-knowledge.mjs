@@ -53,8 +53,8 @@ if (!Array.isArray(manifest.sources) || manifest.sources.length !== 7) {
 const registry = parseConceptRegistry(
   JSON.parse(contents.get("knowledge/CONCEPT_REGISTRY.json")),
 );
-if (registry.concepts.length !== 40) {
-  throw new Error("CONCEPT_REGISTRY.json must contain the 40 reviewed writing methods.");
+if (registry.concepts.length !== 45) {
+  throw new Error("CONCEPT_REGISTRY.json must contain the 45 writing methods.");
 }
 const requiredCategories = [
   "editorial-contract",
@@ -198,8 +198,8 @@ const pluginManifest = JSON.parse(
 if (pluginManifest.name !== "matthew-lane-writing-assistant") {
   throw new Error("Writing Assistant MCP plugin package identity changed.");
 }
-if (pluginManifest.version !== "0.48.0") {
-  throw new Error("Writing Assistant MCP plugin candidate must be version 0.48.0.");
+if (pluginManifest.version !== "0.49.0") {
+  throw new Error("Writing Assistant MCP plugin candidate must be version 0.49.0.");
 }
 if (
   pluginManifest.author?.name !== "Matthew Lane" ||

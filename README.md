@@ -154,7 +154,7 @@ This repository does not claim to retrain a base model or guarantee permanent mo
 flowchart LR
     UI[React editor] --> API[Express API]
     API --> P[Plan: select methods]
-    C[40-concept registry] --> P
+    C[45-concept registry] --> P
     P --> R[Retrieve full records]
     C --> R
     S[Canonical contract] --> W[Write]
@@ -206,7 +206,7 @@ The MCP server preserves its four baseline tools and adds a bounded book-informe
 - `get_writing_coverage` — expose all seven source identities/caveats, forty method mappings, and tracked reviewed/unreviewed page counts.
 - `check_writing_revision` — with explicit authorization to transmit the original and candidate, run bounded literal fidelity/state checks and supported exact arithmetic/unit/date/percentage calculations. These return review candidates, not semantic certification or external fact verification.
 
-The extension currently makes 203 original cards available across forty stable methods. All 1,360 supplied PDF pages have a first-pass disposition: 1,310 tracked text-reviewed pages and fifty separate visual dispositions, with zero unresolved supplied-page gaps. The legacy unreviewed-text count is fifty and includes inspected covers, blanks, illustrated context and advertisements. Recognition, application and non-application obligations are recorded in sixteen authored evals/book-review-*.cases.json datasets.
+The extension currently makes 208 original cards available across forty-five stable methods. All 1,360 supplied PDF pages have a first-pass disposition: 1,310 tracked text-reviewed pages and fifty separate visual dispositions, with zero unresolved supplied-page gaps. The legacy unreviewed-text count is fifty and includes inspected covers, blanks, illustrated context and advertisements. Recognition, application and non-application obligations are recorded in sixteen authored evals/book-review-*.cases.json datasets.
 
 All seven supplied PDFs have complete first-pass page accounting, not independent idea or judgment validation. The Bookey file remains an incomplete secondary summary; see [its source audit](docs/BOOKEY_SUMMARY_IDEA_AUDIT.md). See [the King audit](docs/KING_IDEA_AUDIT.md), [the Zinsser audit](docs/ZINSSER_IDEA_AUDIT.md) and [the Klinkenborg audit](docs/KLINKENBORG_IDEA_AUDIT.md) for mechanisms and qualifications. The opening Artful Sentences pass adds 61 text pages, three inspected blanks and nine conditional cards; the following verb/modifier/preposition pass adds fifty pages, nine cards and two provenance expansions. See [its first-pass idea audit](docs/ARTFUL_SENTENCES_IDEA_AUDIT.md). The coordination/openers/branching pass adds forty-eight pages, eight cards and four existing-method refinements, with controls for inclusive choice, attachment, recoverable literary departures and retained qualifications. The closing pass adds one hundred text-reviewed pages, nine inspected dispositions, ten cards and four existing-method refinements; Artful Sentences now has complete first-pass page accounting, with independent idea and execution validation still pending.
 
@@ -228,7 +228,7 @@ idea, semantic-judgment or intended-host validation.
 
 ### Idea-by-idea reliability service
 
-An offline validation service now turns 203 provisional idea units into 812
+An offline validation service now turns 208 provisional idea units into 832
 recognition/application/exception/omission obligations and lists 171 source
 sections for independent interpretation and completeness review. It validates
 private, preregistered cases, observed outputs, independent human criterion
@@ -274,6 +274,10 @@ WRITING_ASSISTANT_MCP_URL=https://writing-assistant-mcp.up.railway.app/mcp \
 ```
 
 See [the plugin package README](products/writing-assistant-plugin/README.md) for testing and review steps.
+
+## Creative discovery and writer development
+
+Beyond editing, the assistant can help writers discover what to say through five explicitly addressable creative methods: analogical discovery, conceptual reframing, imaginative concretization, productive inversion, and generative exploration with coaching. These methods are opt-in. They generate labeled possibilities, not fabricated real-world facts, and preserve authorship, voice, genre and editing boundaries. Ask for a new angle, a set of distinct fictional possibilities, or a writing exercise and feedback; ordinary proofreading does not activate creative intervention. See [the creative discovery guidance](knowledge/SEMANTIC_COMPOSITION.md#creative-discovery-and-writer-development). Five original repository-authored cards and six paired development cases (including a restraint case) cover the new methods; they are not additional PDF-source coverage or measured creativity/learning gains. Independent blind quality and writer-transfer tests remain required.
 
 ## Source integrity
 
@@ -360,7 +364,7 @@ npm run smoke
 
 The live smoke test requires a configured OpenAI project with available API credits. If OpenAI returns `credit_balance_exhausted`, add API credits at [OpenAI billing](https://platform.openai.com/settings/organization/billing) or inspect the organization's [usage limits](https://platform.openai.com/settings/organization/limits). ChatGPT subscriptions and API billing are separate. For lower-cost experiments, `OPENAI_MODEL=gpt-5.4-mini` is an available starter configuration; keep the stronger configured model when prose quality is the priority.
 
-Behavioral contracts live in [evals/](evals/). The paired concept suite contains 18 recognition and 18 execution cases that jointly cover every registry concept, including chronology, quantity, knowledge-path, fictional-rule, causal-transition, faithful-reconstruction, and non-invention behavior. `evals/writing.cases.json` adds cross-cutting regression cases for genericness, false causality, modifier attachment, purposeful repetition, voice-sample handling, whole-piece structure, and the ability to leave already-good prose unchanged. Live result files are ignored because they can contain evaluated drafts and outputs.
+Behavioral contracts live in [evals/](evals/). The paired concept suite contains 24 recognition and 24 execution cases that jointly cover every registry concept, including chronology, quantity, knowledge-path, fictional-rule, causal-transition, faithful-reconstruction, and non-invention behavior. `evals/writing.cases.json` adds cross-cutting regression cases for genericness, false causality, modifier attachment, purposeful repetition, voice-sample handling, whole-piece structure, and the ability to leave already-good prose unchanged. Live result files are ignored because they can contain evaluated drafts and outputs.
 
 ## Privacy and security
 

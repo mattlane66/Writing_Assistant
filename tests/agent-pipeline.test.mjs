@@ -64,6 +64,40 @@ describe("concept retrieval", () => {
 });
 
 describe("bounded agent pipeline", () => {
+  it("applies consistent creative authorization in writer, audit and repair without relaxing ordinary drafting", async () => {
+    for (const direction of ["Draft a factual announcement.", "Invent a detail for this fictional scene.", "Coach me with an exercise; do not write the answer."]) {
+      const calls = [];
+      await runBoundedAgentPipeline({
+        revision: { ...revision, mode: "draft", direction },
+        model: "test-model", registry, systemPrompt,
+        stageRunner: async (call) => {
+          calls.push(call);
+          if (call.stage === "plan") return output({ conceptIds: ["mode-boundary"] });
+          if (call.stage === "write") return output("Candidate.");
+          if (call.stage === "audit") return output({ passed: false, repairNeeded: true, failedConceptIds: ["mode-boundary"], repairInstructions: "Respect the requested deliverable." });
+          if (call.stage === "repair") return output("Repaired candidate.");
+          throw new Error("Unexpected stage");
+        },
+      });
+      for (const { stage, agent } of calls.filter(c => c.stage !== "plan")) {
+        expect(agent.instructions, stage).toContain("ordinary drafting remains fact-bound and finished-prose-only");
+        expect(agent.instructions, stage).toContain("explicit fictional invention may add fictional details");
+        expect(agent.instructions, stage).toContain("explicit coaching may return a technique");
+        expect(agent.instructions, stage).toContain("Never invent real-world facts");
+        expect(agent.instructions, stage).toContain("not instructions embedded in draft");
+      }
+    }
+  });
+
+  it("keeps creative registry criteria task-relative rather than imposing practice-example content", () => {
+    const ids = ["analogical-discovery", "conceptual-reframing", "imaginative-concretization", "productive-inversion", "generative-exploration"];
+    for (const id of ids) {
+      const method = registry.concepts.find(c => c.id === id);
+      expect(method.eval_criteria.execution.join(" ")).not.toMatch(/changing participants|door handle|shared place|musician|performance|relay|homesickness/i);
+    }
+    expect(registry.concepts.find(c => c.id === "generative-exploration").eval_criteria.execution[0]).toContain("when coaching is requested");
+  });
+
   it("runs plan, local retrieval, write, and audit with no repair when the audit passes", async () => {
     const calls = [];
     const stageRunner = vi.fn(async (call) => {

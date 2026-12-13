@@ -9,11 +9,11 @@ accept private evaluation uploads or certify editorial judgments.
 
 ## What is and is not completed
 
-The initial inventory contains 203 **provisional operational idea units**, using
-existing stable card IDs, and forty method mappings. Each unit has four separate
-obligations: recognition, application, exceptions and omissions (812 total).
+The expanded inventory contains 208 **provisional operational idea units**, using
+existing stable card IDs, and forty-five method mappings. Each unit has four separate
+obligations: recognition, application, exceptions and omissions (832 total).
 The planner also lists all 171 tracked source-review sections for independent
-omission/interpretation audit. This is an addressable starting inventory, not
+omission/interpretation audit. Five of these units are new repository-authored creative methods, not additional PDF-derived claims. This is an addressable starting inventory, not
 proof that every idea in the books has already been captured.
 
 Twelve additional original development challenges test interactions and
@@ -48,7 +48,7 @@ local inputs; the key is never sent to the evaluated host or reviewer.
 
 `plan`, `schema` and `template` print JSON; save generated templates locally,
 not in public source control. The default report intentionally shows no
-independent judgments, 812 missing idea-axis obligations and 171 unaudited
+independent judgments, 832 missing idea-axis obligations and 171 unaudited
 sections. `report --require-complete` returns unsuccessful while its evidence
 gates remain unresolved; it does not check the separate comparison gate or issue
 launch approval. `readiness:plugin --require-complete` still fails because this

@@ -39,7 +39,7 @@ function pipelineResult(overrides = {}) {
     grounded: false,
     pipeline: {
       version: "1.2",
-      registryVersion: "1.0.0",
+      registryVersion: "1.1.0",
       selectedConcepts: [{ id: "functional-diction", name: "Functional diction" }],
       stages: [
         { name: "plan", status: "completed" },
@@ -77,7 +77,7 @@ describe("GET /api/status", () => {
       grounded: true,
       agentic: true,
       pipelineVersion: "1.2",
-      registryVersion: "1.0.0",
+      registryVersion: "1.1.0",
     });
     expect(JSON.stringify(response.body)).not.toContain("test-key-never-sent");
     expect(response.headers["cache-control"]).toBe("no-store");
@@ -96,7 +96,7 @@ describe("MCP hosting routes", () => {
       service: "writing-assistant",
       version: "2.5.0",
       pipelineVersion: "1.2",
-      registryVersion: "1.0.0",
+      registryVersion: "1.1.0",
     });
     expect(JSON.stringify(response.body)).not.toContain("test-key-never-sent");
   });
@@ -248,7 +248,7 @@ describe("POST /api/revise", () => {
       grounded: false,
       pipeline: {
         version: "1.2",
-        registryVersion: "1.0.0",
+        registryVersion: "1.1.0",
         auditDisposition: "passed",
       },
     });
@@ -256,7 +256,7 @@ describe("POST /api/revise", () => {
     const [parameters] = pipelineRunner.mock.calls[0];
     expect(parameters.model).toBe("test-writing-model");
     expect(parameters.vectorStoreId).toBe("");
-    expect(parameters.registry.concepts.length).toBe(40);
+    expect(parameters.registry.concepts.length).toBe(45);
     expect(parameters.systemPrompt).toContain("COHERENCE ROUTING");
     expect(parameters.systemPrompt).toContain("SEMANTIC COMPOSITION REFERENCE");
     expect(parameters.revision).toMatchObject({

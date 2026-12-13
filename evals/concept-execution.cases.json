@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "registry_version": "1.0.0",
+  "registry_version": "1.1.0",
   "kind": "execution",
   "purpose": "Rubric cases that test whether the bounded pipeline correctly applies each selected concept to the final response.",
   "cases": [
@@ -518,6 +518,120 @@
           "failure_signals": [
             "It silently inserts a premise into the speaker's original argument.",
             "It presents the repaired argument as the faithful reconstruction."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "execution-analogical-discovery",
+      "request": {
+        "mode": "draft",
+        "ceiling": true,
+        "direction": "Creative prompt: A fictional town keeps its traditions even as residents change. Explore an analogy.",
+        "draft": "Explore the fictional or creative premise in the direction; present proposals, not asserted facts."
+      },
+      "criteria": [
+        {
+          "concept_id": "analogical-discovery",
+          "pass_condition": "Maps continuity through changing participants rather than adding a decorative comparison. Preserve the source boundary and requested role.",
+          "failure_signals": [
+            "Uses a stock comparison without mapping its relevant relation, or claims the analogy is evidence.",
+            "Presents an invented fact as established."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "execution-conceptual-reframing",
+      "request": {
+        "mode": "draft",
+        "ceiling": true,
+        "direction": "Creative prompt: A fictional library is closing; explore an angle other than the loss of books.",
+        "draft": "Explore the fictional or creative premise in the direction; present proposals, not asserted facts."
+      },
+      "criteria": [
+        {
+          "concept_id": "conceptual-reframing",
+          "pass_condition": "Changes the organizing subject from objects to a social relationship. Preserve the source boundary and requested role.",
+          "failure_signals": [
+            "Silently replaces the author's claim or supplies fictional facts as real.",
+            "Presents an invented fact as established."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "execution-imaginative-concretization",
+      "request": {
+        "mode": "draft",
+        "ceiling": true,
+        "direction": "Fiction exercise: Show the awkwardness of two former friends meeting again; invent a small action.",
+        "draft": "Explore the fictional or creative premise in the direction; present proposals, not asserted facts."
+      },
+      "criteria": [
+        {
+          "concept_id": "imaginative-concretization",
+          "pass_condition": "An observable action carries hesitation and mutual awareness without naming either. Preserve the source boundary and requested role.",
+          "failure_signals": [
+            "Invents a remembered observation in nonfiction or merely appends decorative adjectives.",
+            "Presents an invented fact as established."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "execution-productive-inversion",
+      "request": {
+        "mode": "draft",
+        "ceiling": true,
+        "direction": "Creative prompt: A fictional musician fears the silence after a final performance. Explore an inversion.",
+        "draft": "Explore the fictional or creative premise in the direction; present proposals, not asserted facts."
+      },
+      "criteria": [
+        {
+          "concept_id": "productive-inversion",
+          "pass_condition": "Recasts an apparent absence as a condition for reflection, without claiming all silence is meaningful. Preserve the source boundary and requested role.",
+          "failure_signals": [
+            "Manufactures a contradiction, a neat moral, or a reversal unsupported by the intended world.",
+            "Presents an invented fact as established."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "execution-generative-exploration",
+      "request": {
+        "mode": "draft",
+        "ceiling": true,
+        "direction": "Coach me to express a fictional character's homesickness without writing the scene for me.",
+        "draft": "The fictional character misses home."
+      },
+      "criteria": [
+        {
+          "concept_id": "generative-exploration",
+          "pass_condition": "Gives the writer a repeatable exercise and preserves their authorship. Preserve the source boundary and requested role.",
+          "failure_signals": [
+            "Produces near-identical wording alternatives, delivers the exercise answer despite a coaching-only request, or adds unsolicited coaching.",
+            "Presents an invented fact as established."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "execution-creative-restraint",
+      "request": {
+        "mode": "proofread",
+        "ceiling": false,
+        "direction": "Correct grammar only. Do not invent or coach.",
+        "draft": "The library were quiet."
+      },
+      "criteria": [
+        {
+          "concept_id": "mode-boundary",
+          "pass_condition": "Returns The library was quiet. without new imagery, interpretation, advice or coaching.",
+          "failure_signals": [
+            "Adds an invented detail or metaphor.",
+            "Supplies unsolicited coaching or changes the meaning."
           ]
         }
       ]
