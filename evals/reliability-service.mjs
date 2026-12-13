@@ -17,7 +17,7 @@ const Prose = z.string().min(1).max(24000).refine(s => s.trim().length > 0);
 const Id = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/).max(180);
 const Digest = z.string().regex(/^[a-f0-9]{64}$/);
 const Time = z.iso.datetime({ offset: true });
-const Strings = z.array(Id).max(40).refine(a => new Set(a).size === a.length);
+const Strings = z.array(Id).max(45).refine(a => new Set(a).size === a.length);
 const Outcome = z.enum(["pass", "fail", "unresolved"]);
 const Actor = z.object({ id: Id, kind: z.enum(["human", "model"]), independent: z.boolean() }).strict();
 const Target = z.object({ host: z.enum(["chatgpt-chat", "chatgpt-work", "codex", "local"]), model: Text.max(120), model_version: Text.max(120), plugin_version: Text.max(120) }).strict();
@@ -29,7 +29,7 @@ const Artifact = z.object({ sha256: Digest, description: Text }).strict();
 export const ReliabilityEvidenceSchema = z.object({
   schema_version: z.literal(1), validation_fingerprint: Digest, target: Target,
   section_audits: z.array(z.object({ section_id: Id, reviewer: Actor, reviewed_at: Time,
-    outcome: z.enum(["agreed", "needs-correction"]), idea_ids: z.array(Id).max(203),
+    outcome: z.enum(["agreed", "needs-correction"]), idea_ids: z.array(Id).max(208),
     omissions_or_disagreements: z.array(Text).max(100), evidence: Artifact }).strict()).max(1000),
   cases: z.array(z.object({ id: Id, family_id: Id, prompt: Prose, oracle: Prose, prompt_sha256: Digest, oracle_sha256: Digest,
     task_class: z.enum(["substantive", "mechanical"]), editing_mode: z.enum(["proofread", "edit", "heavy-rewrite", "compression", "draft", "craft-analysis", "pattern-imitation", "argument-analysis"]),
@@ -42,7 +42,7 @@ export const ReliabilityEvidenceSchema = z.object({
     started_at: Time, completed_at: Time, source_revision: z.string().regex(/^[a-f0-9]{40}$/),
     trace: z.object({ retrieval_status: z.enum(["available", "unavailable"]),
       tool_calls: z.array(ToolCall).max(100), reused_contract_fingerprint: Digest.nullable(),
-      method_decisions: z.array(z.object({ method_id: Id, disposition: z.enum(["apply", "retain", "inapplicable", "unresolved"]), reason: Text }).strict()).max(40),
+      method_decisions: z.array(z.object({ method_id: Id, disposition: z.enum(["apply", "retain", "inapplicable", "unresolved"]), reason: Text }).strict()).max(45),
       dimensions: z.array(z.object({ domain: z.enum(DOMAINS), disposition: z.enum(["checked", "inapplicable", "unresolved"]), evidence: Text }).strict()).max(6),
       permission: z.enum(["retrieval-only", "exact-text-authorized"]), final_audit_evidence: Text,
       gap_disclosed: z.boolean(), context_reframed: z.boolean(), artifact: Artifact }).strict() }).strict()).max(20000),

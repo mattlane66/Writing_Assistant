@@ -17,7 +17,7 @@ function ratingInput(p) { return { reviewer: { id: "qa-editor", independent: fal
 describe("private review workbench contracts", () => {
   it("imports empty evidence without manufacturing quality results", () => {
     const r = importWorkspace(emptyReliabilityEvidence(plan), plan);
-    expect(r.report.metrics.distinct_held_out_cases_judged).toBe(0); expect(r.report.missing_obligations).toHaveLength(812);
+    expect(r.report.metrics.distinct_held_out_cases_judged).toBe(0); expect(r.report.missing_obligations).toHaveLength(832);
   });
   it("keeps captured prose and prior evidence immutable", () => {
     const e = reviewFixture(plan); const before = JSON.stringify(e);

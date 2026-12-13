@@ -73,10 +73,26 @@ describe("Writing Assistant MCP tool execution", () => {
     });
 
     expect(result.isError).not.toBe(true);
-    expect(result.structuredContent.registry_version).toBe("1.0.0");
+    expect(result.structuredContent.registry_version).toBe("1.1.0");
     expect(result.structuredContent.methods.length).toBeGreaterThan(0);
     expect(result.structuredContent.methods.some(({ id }) => id === "meaning-voice-fidelity")).toBe(true);
     expect(JSON.stringify(result.structuredContent)).toContain("procedure");
+  });
+
+  it("retrieves the creative discovery methods and their explicit restraint boundaries", async () => {
+    const ids = ["analogical-discovery", "conceptual-reframing", "imaginative-concretization", "productive-inversion", "generative-exploration"];
+    const result = await callWritingAssistantTool("get_writing_methods", { ids });
+    expect(result.isError).not.toBe(true);
+    expect(result.structuredContent.methods.map(m => m.id)).toEqual(ids);
+    for (const method of result.structuredContent.methods) {
+      expect(method.anti_triggers.join(" ")).toContain("proofreading");
+      expect(method.exceptions.join(" ")).toContain("authorization");
+      const search = await callWritingAssistantTool("search_writing_methods", { query: method.name, limit: 5 });
+      expect(search.structuredContent.methods.map(m => m.id)).toContain(method.id);
+    }
+    const reference = await callWritingAssistantTool("get_writing_reference", { reference: "semantic-composition" });
+    expect(reference.structuredContent.content).toContain("Creative discovery and writer development");
+    expect(reference.structuredContent.content).toContain("opt-in stage");
   });
 
   it("fetches full methods by id", async () => {
@@ -137,7 +153,7 @@ describe("Writing Assistant MCP tool execution", () => {
 
     expect(result.isError).not.toBe(true);
     expect(result.structuredContent.integration).toMatchObject({
-      registry_version: "1.0.0",
+      registry_version: "1.1.0",
       editing_mode: "craft-analysis",
     });
     expect(result.structuredContent.integration.source_revision).toBeTruthy();

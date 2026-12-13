@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "corpus_version": "2.20.0",
+  "corpus_version": "2.21.0",
   "method": "bm25+concept-tag-relations",
   "example_policy": "Original illustrative examples; not quotations or factual evidence.",
   "cards": [
@@ -12981,6 +12981,232 @@
           "provenance": "secondary-corroboration",
           "note": "The Q&A contrasts restrictive and nonrestrictive clauses but overstates unchanged meaning after omission; the scope and retention safeguards are application synthesis.",
           "caveat": "Never cite this file as though it were the complete Gary Provost book. Do not let it override complete primary sources or current usage evidence."
+        }
+      ]
+    },
+    {
+      "id": "analogical-discovery-practice",
+      "concept_ids": [
+        "analogical-discovery"
+      ],
+      "title": "Analogical discovery",
+      "mechanism": "Discover a meaningful analogy by mapping a relationship from another domain, not by substituting decorative imagery.",
+      "steps": [
+        "State the target relationship or emotional tension in plain language.",
+        "Generate at least two materially different source domains when useful; map their roles, relations and limits to the target.",
+        "Keep only an analogy that reveals a consequential similarity; discard misleading literal entailments or familiar ornament."
+      ],
+      "triggers": [
+        "The author explicitly seeks a fresh analogy, metaphor or way to make a relationship imaginable."
+      ],
+      "exceptions": [
+        "A direct statement may be more precise; an unfamiliar analogy is not inherently better.",
+        "Use only within explicit creative or coaching authorization; preserve real-world facts and authorial commitments."
+      ],
+      "tags": [
+        "analogical-discovery",
+        "analogical discovery",
+        "creative discovery",
+        "writer development"
+      ],
+      "example": {
+        "before": "Creative prompt: A fictional town keeps its traditions even as residents change. Explore an analogy.",
+        "after": "One possible analogy is a relay: individual runners change, but each receives and passes on the same baton. The mapping concerns transmission, not identical traditions or people.",
+        "why": "Maps continuity through changing participants rather than adding a decorative comparison."
+      },
+      "counterexample": {
+        "text": "Proofread: The town preserves its traditions.",
+        "why_not_apply": "The request does not authorize creative invention; preserve the supplied text and scope."
+      },
+      "sources": [
+        {
+          "kind": "repository",
+          "ref": "knowledge/SEMANTIC_COMPOSITION.md",
+          "locator": "### Analogical discovery",
+          "provenance": "operational-synthesis",
+          "note": "New repository-authored creative practice; not attributed to a source book.",
+          "caveat": "Original repository practice, not a quotation, empirical claim or independently validated technique."
+        }
+      ]
+    },
+    {
+      "id": "conceptual-reframing-practice",
+      "concept_ids": [
+        "conceptual-reframing"
+      ],
+      "title": "Conceptual reframing",
+      "mechanism": "Reconceive the subject through an alternative conceptual frame that changes what the writer notices, asks or understands.",
+      "steps": [
+        "State the existing frame and distinguish established commitments from interpretations.",
+        "Explore another defensible organizing question, scale or perspective; identify what it reveals and what it hides.",
+        "Return possibilities as proposals until the author selects one; test the chosen frame against the supplied facts and purpose."
+      ],
+      "triggers": [
+        "The writer explicitly asks for a new angle or conceptual reframing rather than wording changes."
+      ],
+      "exceptions": [
+        "An alternative frame may distort the subject or displace the author's established position; retain the original if stronger.",
+        "Use only within explicit creative or coaching authorization; preserve real-world facts and authorial commitments."
+      ],
+      "tags": [
+        "conceptual-reframing",
+        "conceptual reframing",
+        "creative discovery",
+        "writer development"
+      ],
+      "example": {
+        "before": "Creative prompt: A fictional library is closing; explore an angle other than the loss of books.",
+        "after": "One possible frame is the loss of a shared place where people could be alone together. This is a proposed theme, not an established fact about any real library.",
+        "why": "Changes the organizing subject from objects to a social relationship."
+      },
+      "counterexample": {
+        "text": "Light edit a factual announcement of a library closure.",
+        "why_not_apply": "The request does not authorize creative invention; preserve the supplied text and scope."
+      },
+      "sources": [
+        {
+          "kind": "repository",
+          "ref": "knowledge/SEMANTIC_COMPOSITION.md",
+          "locator": "### Conceptual reframing",
+          "provenance": "operational-synthesis",
+          "note": "New repository-authored creative practice; not attributed to a source book.",
+          "caveat": "Original repository practice, not a quotation, empirical claim or independently validated technique."
+        }
+      ]
+    },
+    {
+      "id": "imaginative-concretization-practice",
+      "concept_ids": [
+        "imaginative-concretization"
+      ],
+      "title": "Imaginative concretization",
+      "mechanism": "Find a concrete image, action or situation that embodies an abstraction or emotion and lets the reader experience the implication.",
+      "steps": [
+        "Identify what the abstraction means in this context, including any tension or change.",
+        "Search supplied observations for a particular that performs that meaning; in explicitly authorized fiction or brainstorming, offer labeled imagined possibilities.",
+        "Test whether the particular carries the intended implication without explanation, false specificity or compulsory symbolism."
+      ],
+      "triggers": [
+        "The writer asks to make an abstract emotion or idea tangible through imagery, scene or action."
+      ],
+      "exceptions": [
+        "A precise abstract statement may be preferable in technical or direct communication; never invent personal memories.",
+        "Use only within explicit creative or coaching authorization; preserve real-world facts and authorial commitments."
+      ],
+      "tags": [
+        "imaginative-concretization",
+        "imaginative concretization",
+        "creative discovery",
+        "writer development"
+      ],
+      "example": {
+        "before": "Fiction exercise: Show the awkwardness of two former friends meeting again; invent a small action.",
+        "after": "Possible scene: Each reached for the same door handle, then both let go.",
+        "why": "An observable action carries hesitation and mutual awareness without naming either."
+      },
+      "counterexample": {
+        "text": "Memoir edit: I was nervous when we met again. No details supplied.",
+        "why_not_apply": "The request does not authorize creative invention; preserve the supplied text and scope."
+      },
+      "sources": [
+        {
+          "kind": "repository",
+          "ref": "knowledge/SEMANTIC_COMPOSITION.md",
+          "locator": "### Imaginative concretization",
+          "provenance": "operational-synthesis",
+          "note": "New repository-authored creative practice; not attributed to a source book.",
+          "caveat": "Original repository practice, not a quotation, empirical claim or independently validated technique."
+        }
+      ]
+    },
+    {
+      "id": "productive-inversion-practice",
+      "concept_ids": [
+        "productive-inversion"
+      ],
+      "title": "Productive inversion",
+      "mechanism": "Explore whether reversing an assumption, expectation, or apparent opposition yields a meaningful new insight rather than a contrived paradox.",
+      "steps": [
+        "Identify the ordinary expectation and the relationship on which it depends.",
+        "Test a reversal or change of perspective as a hypothesis; specify the conditions under which it makes sense.",
+        "Reject an inversion that contradicts established facts or substitutes cleverness for meaning; preserve unresolved tensions."
+      ],
+      "triggers": [
+        "The author explicitly invites a surprising insight, reversal or examination of an assumed opposition."
+      ],
+      "exceptions": [
+        "Not all opposites are interchangeable; an ordinary explanation may be more accurate and affecting.",
+        "Use only within explicit creative or coaching authorization; preserve real-world facts and authorial commitments."
+      ],
+      "tags": [
+        "productive-inversion",
+        "productive inversion",
+        "creative discovery",
+        "writer development"
+      ],
+      "example": {
+        "before": "Creative prompt: A fictional musician fears the silence after a final performance. Explore an inversion.",
+        "after": "Possible inversion: the silence might be the first moment the musician can hear what the performance meant to them. This is a proposed reading, not a fact about the character.",
+        "why": "Recasts an apparent absence as a condition for reflection, without claiming all silence is meaningful."
+      },
+      "counterexample": {
+        "text": "Correct punctuation in a factual statement about the performance.",
+        "why_not_apply": "The request does not authorize creative invention; preserve the supplied text and scope."
+      },
+      "sources": [
+        {
+          "kind": "repository",
+          "ref": "knowledge/SEMANTIC_COMPOSITION.md",
+          "locator": "### Productive inversion",
+          "provenance": "operational-synthesis",
+          "note": "New repository-authored creative practice; not attributed to a source book.",
+          "caveat": "Original repository practice, not a quotation, empirical claim or independently validated technique."
+        }
+      ]
+    },
+    {
+      "id": "generative-exploration-practice",
+      "concept_ids": [
+        "generative-exploration"
+      ],
+      "title": "Generative exploration and writer coaching",
+      "mechanism": "Develop materially different creative possibilities before selection; help writers practice transferable discovery rather than merely outsourcing prose.",
+      "steps": [
+        "Agree on the creative question, invariants and whether the writer wants options, coaching or finished prose.",
+        "Generate two or three distinct conceptual possibilities when the task warrants it, not synonym variants; compare insight, fit, specificity, restraint and tradeoffs.",
+        "In coaching, offer a targeted exercise or question, invite the writer's own attempt, and explain the effect of a choice using their material without completing the exercise for them unless asked.",
+        "Keep alternatives separate from established content; compose only within the authorized scope and audit the selected result."
+      ],
+      "triggers": [
+        "The writer explicitly asks to brainstorm, explore creative alternatives, learn a craft technique or practice writing."
+      ],
+      "exceptions": [
+        "Do not make a routine editing task a lesson or impose multiple alternatives on a user requesting only a finished draft.",
+        "Use only within explicit creative or coaching authorization; preserve real-world facts and authorial commitments."
+      ],
+      "tags": [
+        "generative-exploration",
+        "generative exploration and writer coaching",
+        "creative discovery",
+        "writer development"
+      ],
+      "example": {
+        "before": "Coach me to express a fictional character's homesickness without writing the scene for me.",
+        "after": "Choose one habitual action that no longer works in the new place. What does the character reach for, expect or listen for? Write two sentences using that action without naming homesickness, then compare what the reader can infer.",
+        "why": "Gives the writer a repeatable exercise and preserves their authorship."
+      },
+      "counterexample": {
+        "text": "Return only a proofread version of the paragraph.",
+        "why_not_apply": "The request does not authorize creative invention; preserve the supplied text and scope."
+      },
+      "sources": [
+        {
+          "kind": "repository",
+          "ref": "knowledge/SEMANTIC_COMPOSITION.md",
+          "locator": "### Generative exploration and writer coaching",
+          "provenance": "operational-synthesis",
+          "note": "New repository-authored creative practice; not attributed to a source book.",
+          "caveat": "Original repository practice, not a quotation, empirical claim or independently validated technique."
         }
       ]
     }

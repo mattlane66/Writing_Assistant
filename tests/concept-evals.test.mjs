@@ -31,9 +31,9 @@ beforeAll(async () => {
 describe("concept eval contracts", () => {
   it("covers every registry concept in both recognition and execution datasets", () => {
     expect(validateConceptEvalSuite({ registry, recognition, execution })).toEqual({
-      conceptCount: 40,
-      recognitionCaseCount: 18,
-      executionCaseCount: 18,
+      conceptCount: 45,
+      recognitionCaseCount: 24,
+      executionCaseCount: 24,
     });
   });
 

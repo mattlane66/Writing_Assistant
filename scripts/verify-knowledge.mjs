@@ -53,8 +53,8 @@ if (!Array.isArray(manifest.sources) || manifest.sources.length !== 7) {
 const registry = parseConceptRegistry(
   JSON.parse(contents.get("knowledge/CONCEPT_REGISTRY.json")),
 );
-if (registry.concepts.length !== 40) {
-  throw new Error("CONCEPT_REGISTRY.json must contain the 40 reviewed writing methods.");
+if (registry.concepts.length !== 45) {
+  throw new Error("CONCEPT_REGISTRY.json must contain the 45 writing methods.");
 }
 const requiredCategories = [
   "editorial-contract",

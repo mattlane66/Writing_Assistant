@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "registry_version": "1.0.0",
+  "registry_version": "1.1.0",
   "concepts": [
     {
       "id": "task-contract",
@@ -1951,6 +1951,212 @@
         "execution": [
           "Evaluates the faithful argument before offering a labeled stronger version.",
           "Never misattributes new evidence, premises, qualifications, or conclusions to the source."
+        ]
+      }
+    },
+    {
+      "id": "analogical-discovery",
+      "name": "Analogical discovery",
+      "category": "craft",
+      "description": "Discover a meaningful analogy by mapping a relationship from another domain, not by substituting decorative imagery.",
+      "procedure": [
+        "State the target relationship or emotional tension in plain language.",
+        "Generate at least two materially different source domains when useful; map their roles, relations and limits to the target.",
+        "Keep only an analogy that reveals a consequential similarity; discard misleading literal entailments or familiar ornament."
+      ],
+      "triggers": [
+        "The author explicitly seeks a fresh analogy, metaphor or way to make a relationship imaginable."
+      ],
+      "anti_triggers": [
+        "Do not activate as an intervention for proofreading, ordinary editing, compression or diagnosis.",
+        "Do not invent real-world details or override the author's established meaning."
+      ],
+      "exceptions": [
+        "A direct statement may be more precise; an unfamiliar analogy is not inherently better.",
+        "Use only within explicit creative or coaching authorization; preserve real-world facts and authorial commitments."
+      ],
+      "sources": [
+        {
+          "kind": "repository",
+          "ref": "knowledge/SEMANTIC_COMPOSITION.md",
+          "locator": "## Creative discovery and writer development",
+          "provenance": "operational-synthesis",
+          "note": "New repository-authored creative practice; not attributed to a source book."
+        }
+      ],
+      "eval_criteria": {
+        "recognition": [
+          "The author explicitly seeks a fresh analogy, metaphor or way to make a relationship imaginable.",
+          "Recognizes the authorization boundary and when the method is unnecessary."
+        ],
+        "execution": [
+          "Maps continuity through changing participants rather than adding a decorative comparison.",
+          "Retains source commitments and labels speculative proposals."
+        ]
+      }
+    },
+    {
+      "id": "conceptual-reframing",
+      "name": "Conceptual reframing",
+      "category": "craft",
+      "description": "Reconceive the subject through an alternative conceptual frame that changes what the writer notices, asks or understands.",
+      "procedure": [
+        "State the existing frame and distinguish established commitments from interpretations.",
+        "Explore another defensible organizing question, scale or perspective; identify what it reveals and what it hides.",
+        "Return possibilities as proposals until the author selects one; test the chosen frame against the supplied facts and purpose."
+      ],
+      "triggers": [
+        "The writer explicitly asks for a new angle or conceptual reframing rather than wording changes."
+      ],
+      "anti_triggers": [
+        "Do not activate as an intervention for proofreading, ordinary editing, compression or diagnosis.",
+        "Do not invent real-world details or override the author's established meaning."
+      ],
+      "exceptions": [
+        "An alternative frame may distort the subject or displace the author's established position; retain the original if stronger.",
+        "Use only within explicit creative or coaching authorization; preserve real-world facts and authorial commitments."
+      ],
+      "sources": [
+        {
+          "kind": "repository",
+          "ref": "knowledge/SEMANTIC_COMPOSITION.md",
+          "locator": "## Creative discovery and writer development",
+          "provenance": "operational-synthesis",
+          "note": "New repository-authored creative practice; not attributed to a source book."
+        }
+      ],
+      "eval_criteria": {
+        "recognition": [
+          "The writer explicitly asks for a new angle or conceptual reframing rather than wording changes.",
+          "Recognizes the authorization boundary and when the method is unnecessary."
+        ],
+        "execution": [
+          "Changes the organizing subject from objects to a social relationship.",
+          "Retains source commitments and labels speculative proposals."
+        ]
+      }
+    },
+    {
+      "id": "imaginative-concretization",
+      "name": "Imaginative concretization",
+      "category": "craft",
+      "description": "Find a concrete image, action or situation that embodies an abstraction or emotion and lets the reader experience the implication.",
+      "procedure": [
+        "Identify what the abstraction means in this context, including any tension or change.",
+        "Search supplied observations for a particular that performs that meaning; in explicitly authorized fiction or brainstorming, offer labeled imagined possibilities.",
+        "Test whether the particular carries the intended implication without explanation, false specificity or compulsory symbolism."
+      ],
+      "triggers": [
+        "The writer asks to make an abstract emotion or idea tangible through imagery, scene or action."
+      ],
+      "anti_triggers": [
+        "Do not activate as an intervention for proofreading, ordinary editing, compression or diagnosis.",
+        "Do not invent real-world details or override the author's established meaning."
+      ],
+      "exceptions": [
+        "A precise abstract statement may be preferable in technical or direct communication; never invent personal memories.",
+        "Use only within explicit creative or coaching authorization; preserve real-world facts and authorial commitments."
+      ],
+      "sources": [
+        {
+          "kind": "repository",
+          "ref": "knowledge/SEMANTIC_COMPOSITION.md",
+          "locator": "## Creative discovery and writer development",
+          "provenance": "operational-synthesis",
+          "note": "New repository-authored creative practice; not attributed to a source book."
+        }
+      ],
+      "eval_criteria": {
+        "recognition": [
+          "The writer asks to make an abstract emotion or idea tangible through imagery, scene or action.",
+          "Recognizes the authorization boundary and when the method is unnecessary."
+        ],
+        "execution": [
+          "An observable action carries hesitation and mutual awareness without naming either.",
+          "Retains source commitments and labels speculative proposals."
+        ]
+      }
+    },
+    {
+      "id": "productive-inversion",
+      "name": "Productive inversion",
+      "category": "craft",
+      "description": "Explore whether reversing an assumption, expectation, or apparent opposition yields a meaningful new insight rather than a contrived paradox.",
+      "procedure": [
+        "Identify the ordinary expectation and the relationship on which it depends.",
+        "Test a reversal or change of perspective as a hypothesis; specify the conditions under which it makes sense.",
+        "Reject an inversion that contradicts established facts or substitutes cleverness for meaning; preserve unresolved tensions."
+      ],
+      "triggers": [
+        "The author explicitly invites a surprising insight, reversal or examination of an assumed opposition."
+      ],
+      "anti_triggers": [
+        "Do not activate as an intervention for proofreading, ordinary editing, compression or diagnosis.",
+        "Do not invent real-world details or override the author's established meaning."
+      ],
+      "exceptions": [
+        "Not all opposites are interchangeable; an ordinary explanation may be more accurate and affecting.",
+        "Use only within explicit creative or coaching authorization; preserve real-world facts and authorial commitments."
+      ],
+      "sources": [
+        {
+          "kind": "repository",
+          "ref": "knowledge/SEMANTIC_COMPOSITION.md",
+          "locator": "## Creative discovery and writer development",
+          "provenance": "operational-synthesis",
+          "note": "New repository-authored creative practice; not attributed to a source book."
+        }
+      ],
+      "eval_criteria": {
+        "recognition": [
+          "The author explicitly invites a surprising insight, reversal or examination of an assumed opposition.",
+          "Recognizes the authorization boundary and when the method is unnecessary."
+        ],
+        "execution": [
+          "Recasts an apparent absence as a condition for reflection, without claiming all silence is meaningful.",
+          "Retains source commitments and labels speculative proposals."
+        ]
+      }
+    },
+    {
+      "id": "generative-exploration",
+      "name": "Generative exploration and writer coaching",
+      "category": "craft",
+      "description": "Develop materially different creative possibilities before selection; help writers practice transferable discovery rather than merely outsourcing prose.",
+      "procedure": [
+        "Agree on the creative question, invariants and whether the writer wants options, coaching or finished prose.",
+        "Generate two or three distinct conceptual possibilities when the task warrants it, not synonym variants; compare insight, fit, specificity, restraint and tradeoffs.",
+        "In coaching, offer a targeted exercise or question, invite the writer's own attempt, and explain the effect of a choice using their material without completing the exercise for them unless asked.",
+        "Keep alternatives separate from established content; compose only within the authorized scope and audit the selected result."
+      ],
+      "triggers": [
+        "The writer explicitly asks to brainstorm, explore creative alternatives, learn a craft technique or practice writing."
+      ],
+      "anti_triggers": [
+        "Do not activate as an intervention for proofreading, ordinary editing, compression or diagnosis.",
+        "Do not invent real-world details or override the author's established meaning."
+      ],
+      "exceptions": [
+        "Do not make a routine editing task a lesson or impose multiple alternatives on a user requesting only a finished draft.",
+        "Use only within explicit creative or coaching authorization; preserve real-world facts and authorial commitments."
+      ],
+      "sources": [
+        {
+          "kind": "repository",
+          "ref": "knowledge/SEMANTIC_COMPOSITION.md",
+          "locator": "## Creative discovery and writer development",
+          "provenance": "operational-synthesis",
+          "note": "New repository-authored creative practice; not attributed to a source book."
+        }
+      ],
+      "eval_criteria": {
+        "recognition": [
+          "The writer explicitly asks to brainstorm, explore creative alternatives, learn a craft technique or practice writing.",
+          "Recognizes the authorization boundary and when the method is unnecessary."
+        ],
+        "execution": [
+          "Gives the writer a repeatable exercise and preserves their authorship.",
+          "Retains source commitments and labels speculative proposals."
         ]
       }
     }

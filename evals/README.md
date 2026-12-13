@@ -3,7 +3,7 @@
 ## Independent reliability evidence
 
 The zero-provider `reliability:service` is separate from the optional paid live
-pipeline below. Run `npm run reliability:plan` for 812 provisional idea-axis
+pipeline below. Run `npm run reliability:plan` for 832 provisional idea-axis
 obligations and 171 source-section audits. Run `npm run reliability:report` for
 honest empty evidence; import private actual observations using `--evidence`.
 `reliability-composition-cases.json` adds twelve original paired development

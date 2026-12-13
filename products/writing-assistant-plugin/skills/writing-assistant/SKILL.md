@@ -198,6 +198,13 @@ Before reporting each criticism:
 
 This protocol reduces avoidable mistakes; it does not guarantee semantic correctness, complete book recall, or superiority over another model. Local software tests, authored examples, and a complete extraction are not held-out human validation.
 
+
+## Creative discovery routing
+
+Creative discovery is an opt-in stage, not a license to change facts, authorial intent or editing scope. Activate it only for an explicit request to brainstorm, invent, explore a new angle, develop fictional material, or learn/practice writing. A request to proofread, edit, compress, analyze, or polish does not authorize invention or coaching. An ordinary draft request authorizes composition from the supplied material, not new real-world claims. Preserve genre, source boundaries and existing fictional rules; label proposals, invented fictional details and hypotheses as such until the author adopts them. No invented memoir, quotation, evidence, personal experience or attribution. Do not imitate a named writer's distinctive wording. In coaching, ask the writer to attempt the exercise and give specific feedback; do not substitute a completed answer unless asked. In finished-prose mode, return the requested artifact without a mandatory lesson.
+
+For authorized discovery or coaching, retrieve the applicable methods (analogical-discovery, conceptual-reframing, imaginative-concretization, productive-inversion, generative-exploration) and the creative discovery section of the semantic-composition reference. Explore genuinely distinct possibilities before selecting when useful. Test their fit, limitations and source status. Keep the user's choice and requested deliverable authoritative. If a user requests instruction, offer a repeatable technique and a targeted exercise, then assess their own attempt when supplied. Do not require the bounded exact-text workflow or transmit a draft to select methods. In conservative modes, do not activate these methods as interventions.
+
 ## Host-model workflow
 
 After retrieving the relevant repository guidance, perform the work yourself in distinct internal passes.
