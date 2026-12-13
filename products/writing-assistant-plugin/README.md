@@ -51,3 +51,7 @@ The packager regenerates the fallback editorial reference from the canonical sys
 7. Run the positive and negative review cases in the manifest.
 8. Verify `/.well-known/openai-apps-challenge` when the submission portal gives you a domain token.
 9. In the submission portal, scan tools and confirm every tool advertises readOnlyHint true, destructiveHint false, and openWorldHint false.
+
+### Version 0.49.0
+
+Adds opt-in creative discovery and writer coaching, with five new canonical methods and original practice cards. Production security dependencies have been updated. A GitHub release is source/package publication, not proof of deployment or installed-host activation. Independent quality and writer-transfer evidence remains outstanding.
